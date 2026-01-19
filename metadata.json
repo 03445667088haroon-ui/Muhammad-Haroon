@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Card Manager",
+  "description": "A high-end, secure-feeling ATM and banking dashboard for managing card details, tracking spending with AI insights, and visualizing financial health.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
